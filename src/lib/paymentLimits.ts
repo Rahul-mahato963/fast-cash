@@ -1,0 +1,1 @@
+export const MAX_UPI_PAYMENT_AMOUNT = 100000

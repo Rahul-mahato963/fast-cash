@@ -1,0 +1,36 @@
+.admin-dashboard-stats {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  margin-bottom: var(--base);
+}
+
+.admin-dashboard-stat {
+  flex-direction: column;
+  gap: calc(var(--base) * 0.25);
+  justify-content: flex-start;
+  min-height: calc(var(--base) * 4);
+}
+
+.admin-dashboard-stat__label {
+  color: var(--theme-elevation-500);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+.admin-dashboard-stat__value {
+  color: var(--theme-text);
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.admin-dashboard-stat__note {
+  color: var(--theme-elevation-500);
+  font-size: 0.875rem;
+  line-height: 1.35;
+  margin: 0;
+}
